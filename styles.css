@@ -356,7 +356,7 @@ hr {
 
 @media (width < 750px) {
   .tech {
-    margin-top: 4rem;
+    margin-top: 5rem;
   }
 
   .tech h2 {
@@ -508,7 +508,7 @@ hr {
 
 @media (max-width: 768px) {
   .container-projects {
-    margin-top: 4rem;
+    margin-top: 5rem;
     grid-template-columns: 1fr;
     gap: 0.8rem;
   }
