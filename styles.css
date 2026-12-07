@@ -21,7 +21,7 @@ html {
 
 body {
   background-color: var(--primary-color) /*#101922*/;
-  font-family: "geist pixel", "System-ui";
+  font-family: "Geist Pixel", "System-ui";
   color: var(--primary-light-color);
   min-height: 100vh;
 }
@@ -192,7 +192,7 @@ hr {
 }
 
 .about {
-  padding-top: 4rem;
+  margin-top: 10rem;
   display: grid;
   grid-template-columns: 1fr 1fr 3fr 1fr;
   grid-template-rows: auto;
@@ -211,14 +211,14 @@ hr {
 }
 
 .about p {
-  margin-top: 0rem;
+  margin-top: 0.5rem;
   grid-column: 3/4;
   font-size: 1rem;
   color: var(--secondary-light-color);
 }
 
 .certifications {
-  padding-top: 4rem;
+  margin-top: 4rem;
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto auto minmax(0, 1fr);
   column-gap: 2rem;
@@ -275,6 +275,10 @@ hr {
     height: 90px;
   }
 
+  .about {
+    margin-top: 4rem;
+  }
+
   .about img {
     grid-column: 2/4;
     grid-row: 1/2;
@@ -297,6 +301,9 @@ hr {
 
   .certifications {
     column-gap: 0.5rem;
+    margin-top: 1rem;
+    margin-top: 0;
+    padding-top: 1rem;
   }
 }
 
@@ -304,23 +311,24 @@ hr {
   display: grid;
   grid-template-columns: 1fr 1fr 3fr 1fr;
   grid-template-rows: 1fr 1fr 1fr 1fr;
-  margin-top: 5rem;
+  margin-top: 8rem;
 }
 
 .tech h2 {
   grid-row: 1/2;
-  grid-column: 2/4;
-  align-content: center;
-  place-self: center;
+  grid-column: 2/-1;
+  align-content: start;
+  place-self: start;
   font-size: 2rem;
 }
 
 .tech p {
   grid-row: 2/3;
-  grid-column: 2/4;
+  grid-column: 2/-1;
   color: var(--secondary-light-color);
-  text-align: center;
+  text-align: start;
   font-size: 1rem;
+  margin-top: 0.5rem;
 }
 
 .tech div {
@@ -348,15 +356,22 @@ hr {
 
 @media (width < 750px) {
   .tech {
-    margin-top: 2rem;
+    margin-top: 4rem;
   }
 
   .tech h2 {
+    grid-row: 1/2;
+    grid-column: 1/-1;
     text-align: center;
+    align-content: center;
+    place-self: center;
   }
 
   .tech p {
+    grid-row: 2/3;
+    grid-column: 1/-1;
     text-align: center;
+    margin-top: 0rem;
   }
 
   .tech div {
@@ -414,7 +429,7 @@ hr {
 }
 
 .container-projects {
-  margin-top: 3rem;
+  margin-top: 4rem;
   display: grid;
   grid-template-columns: 1fr repeat(2, minmax(440px, 2fr)) 1fr;
   grid-template-rows: auto;
@@ -427,6 +442,7 @@ hr {
   grid-row: 1/2;
   place-self: center;
   font-size: 2rem;
+  margin-bottom: 1rem;
 }
 
 .card {
@@ -464,9 +480,35 @@ hr {
   grid-row: auto;
 }
 
+/*
+@media (width < 940px) {
+  .container-projects {
+    margin-top: 4rem;
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 580px;
+  }
+
+  .card:first-child {
+    grid-column: auto;
+  }
+
+  .card:nth-child(2) {
+    grid-column: auto;
+  }
+
+  .card:last-child {
+    grid-column: auto;
+  }
+}*/
+
 @media (max-width: 768px) {
   .container-projects {
-    margin-top: 0rem;
+    margin-top: 4rem;
     grid-template-columns: 1fr;
     gap: 0.8rem;
   }
@@ -501,13 +543,17 @@ hr {
   color: var(--secondary-light-color);
 }
 
+.card a {
+  color: whitesmoke;
+}
+
 .card span {
   display: inline-block;
-  padding: 0.1rem 0.5rem;
+  padding: 0.1rem 0.4rem;
   background-color: var(--secondary-dark);
   border: 1px solid var(--border-color);
-  border-radius: 8px;
-  color: whitesmoke;
+  border-radius: 2px;
+  color: rgb(188, 188, 188);
 }
 
 .card-image {
@@ -551,6 +597,7 @@ hr {
   color: gray;
   &:hover {
     color: whitesmoke;
+    background-color: var(--border-color);
   }
 }
 
