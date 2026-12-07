@@ -6,12 +6,12 @@
         <meta name="viewport" content="width=device-width,initial-scale=1.0">
         <meta name="description" content="Junior web developer portfolio with frontend and backend projects">
         <meta name="theme-color" content="black">
-        <link rel="icon" type="image/jpg" href="public/images/code.svg">
+        <link rel="icon" type="image/svg+xml" href="public/images/code.svg">
         <!-- <link rel="stylesheet" href="normalize.css"> -->
         <link rel="stylesheet" href="styles.css">
         <script src="main.js" defer></script>
     </head>
-    <body>
+    <body id="home">
         <div class="particles-bg" id="particlesBg" aria-hidden="true"></div>
         <header class="bar">             
             <nav>
@@ -26,11 +26,22 @@
             <section id="about-me" class="about reveal">
                 <img class="profile reveal" src="/public/images/me.webp" alt="Kevin Ovalle picture" width="1062" height="1267" >
                 <h1 class="reveal">Hi, I am Kevin Ovalle</h1>
-                <p class="reveal">Junior web developer based in Quetzaltenango, Guatemala. I enjoy learning new technologies
+                <p class="reveal">Web developer based in Quetzaltenango, Guatemala. I enjoy learning new technologies
                 and building projects. I have experience developing some backend, frontend and fullstack
                 projects.</p>
             </section>
-            <article class="tech reveal">
+
+            <section class="certifications reveal">
+                <h2>Certifications</h2>
+                    <a href="https://www.credly.com/badges/c0c9182b-777c-4914-afa7-2c244ffa05c3/public_url" target="_blank" rel="noopener noreferrer">
+                        <img src="/public/images/cloud-practitioner.webp" alt="AWS Certified Cloud Practitioner">
+                    </a>
+                    <a href="https://www.credly.com/badges/e462dc3a-f1e4-4b9f-8ae8-6e0a8510cfa2/public_url" target="_blank" rel="noopener noreferrer">
+                        <img src="/public/images/ai-practitioner.webp" alt="AWS Certified AI Practitioner">
+                    </a>
+            </section>
+
+            <section class="tech reveal">
                 <h2>Tech stack</h2>
                 <p>Technologies and tools that I have learned.</p>
                 <div class="reveal">
@@ -44,7 +55,7 @@
                 <img class="images-animation" src="/public/images/git.svg" alt="Git logo" width="100" height="100">
                 <img class="images-animation" src="/public/images/typescript.svg" alt="Typescript logo" width="100" height="100">
                 </div>
-            </article>
+            </section>
 
             <section id="projects" class="container-projects">
                 <h2 class="reveal">Projects</h2>
@@ -52,20 +63,20 @@
                 
                 <article class="card reveal-right">
                     <div class="card-image">
-                    <img src="public/images/dmm.webp" alt="Screenshot of cuentos website">
+                    <img src="/public/images/dmm.webp" alt="Screenshot of cuentos website">
                     </div>
                     <h3 class="reveal-right">Fun AI tales</h3>
                     <p class="reveal-right"><span>React</span> <span>Typescript</span> <span>Express.js</span></p>
                     <p class="reveal-right">Interactive web application to create children's stories using AI with few inputs.</p>
                     <div class="card-links">
-                        <a class="card-link reveal-right" href="https://github.com/Ko-996"><img src="/public/images/github_dark.svg" alt="Github logo"> Github</a>
-                        <a class="card-link reveal-right" href="https://kevin-ovalle.dev"><img class="color-li" src="/public/images/links.svg" alt=""> Link</a>
+                        <a class="card-link reveal-right" href="https://github.com/Ko-996" target="_blank" rel="noopener noreferrer"><img src="/public/images/github_dark.svg" alt="Github logo"> Github</a>
+                        <a class="card-link reveal-right" href="https://kevin-ovalle.dev" target="_blank" rel="noopener noreferrer"><img class="color-li" src="/public/images/links.svg" alt=""> Link</a>
                     </div>
                 </article>
 
                 <article class="card reveal-left">
                     <div class="card-image">
-                    <img src="public/images/dmm.webp" alt="Screenshot of cuentos website">
+                    <img src="/public/images/dmm.webp" alt="Screenshot of cuentos website">
                     </div>
                     <h3 class="reveal-left">Dmm</h3>
                     <p class="reveal-left"><span>React</span> <span>Typescript</span> <span>Express.js</span></p>
