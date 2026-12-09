@@ -1,54 +1,172 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
+        <title>Social Program Management System</title>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Web page of the DMM project">
-        <meta name="theme-color" content="black">
-        <link rel="icon" type="image/jpg" href="public/images/code.svg">
+        <meta name="description" content="A social program management system for the Municipal Women's Office of Salcajá.">
+        <meta name="theme-color" content="#121212">
+        <link rel="icon" type="image/svg+xml" href="public/images/code.svg">
         <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="dmm.css">
+        <script src="main.js" defer></script>
     </head>
-    <body>
-        <header>
-            <nav>
-                <a href="/index.html#home">Home</a>
-                <a href="/index.html#about-me">About</a>
-                <a href="/index.html#projects">Projects</a>
-                <a href="/index.html#contact">Contact</a>
+    <body id="top">
+        <div class="particles-bg" id="particlesBg" aria-hidden="true"></div>
+        <header class="bar">
+            <nav aria-label="Main navigation">
+                <a href="index.html#home">Home</a>
+                <a href="index.html#about-me">About</a>
+                <a href="index.html#projects">Projects</a>
+                <a href="index.html#contact">Contact</a>
             </nav>
         </header>
         <hr class="line">
-        <main>
-            <aside>
-                <h2>Content</h2>
-                <ul>
-                    <li>Overview</li>
-                    <li>Key features</li>
-                    <li>Technology stack</li>
-                </ul>
-            </aside>
-            <article id="overview" class="container-overview">
-                <h1>DMM PROJECT</h1>
-                <p>A web application for a women's support organization to register and manage projects and beneficiaries.</p>
-                <img src="public/images/dmm.webp" alt="DMM Project Screenshot" width="800" height="500">
-                <h2>Project overview</h2>
-                <p></p>
-            </article>
 
-            <article>
-                <h2>Technologies implemented</h2>
-                <p></p>
-            </article>
+        <main class="dmm-page">
+            <section class="dmm-hero">
+                <div class="dmm-hero-copy reveal">
+                    <h1 id="project-title">Social Program<br>Management System</h1>
+                    <p class="dmm-lead">Full-stack web application for the Municipal Women's Office of Salcajá to manage social projects and the people they support.</p>
+                </div>
+
+                <figure class="dmm-carousel reveal-right" role="group" aria-roledescription="carousel" aria-label="DMM project screenshots">
+                    <div class="dmm-carousel-stage" id="dmm-carousel-stage">
+                        <div class="dmm-carousel-slide is-active" role="group" aria-roledescription="slide" aria-label="1 of 3" data-caption="Beneficiary records and dashboard overview" aria-hidden="false">
+                            <img src="public/images/projects/dmm-dashboard.webp" alt="Beneficiary management dashboard with status statistics, search, and a beneficiary table" width="934" height="603">
+                        </div>
+                        <div class="dmm-carousel-slide" role="group" aria-roledescription="slide" aria-label="2 of 3" data-caption="Projects overview" aria-hidden="true">
+                            <img src="public/images/projects/dmm-projects.webp" alt="Projects screen with a list of all projects and their status" width="934" height="463">
+                        </div>
+                        <div class="dmm-carousel-slide" role="group" aria-roledescription="slide" aria-label="3 of 3" data-caption="Beneficiary details and reporting" aria-hidden="true">
+                            <img src="public/images/projects/dmm-beneficiary.webp" alt="Beneficiary details modal with personal information and reporting options" width="928" height="550">
+                        </div>
+                        <div class="dmm-carousel-controls" role="group" aria-label="Carousel controls">
+                            <button class="dmm-carousel-button dmm-carousel-previous" type="button" aria-label="Previous screenshot" aria-controls="dmm-carousel-stage">
+                                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="m15 18-6-6 6-6"></path>
+                                </svg>
+                            </button>
+                            <div class="dmm-carousel-indicators" role="group" aria-label="Choose a screenshot">
+                                <button class="dmm-carousel-indicator is-active" type="button" aria-label="Show screenshot 1 of 2" aria-controls="dmm-carousel-stage" aria-current="true"></button>
+                                <button class="dmm-carousel-indicator" type="button" aria-label="Show screenshot 2 of 2" aria-controls="dmm-carousel-stage" aria-current="false"></button>
+                            </div>
+                            <button class="dmm-carousel-button dmm-carousel-next" type="button" aria-label="Next screenshot" aria-controls="dmm-carousel-stage">
+                                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg>
+                            </button>
+                            <button class="dmm-carousel-button dmm-carousel-toggle" type="button" aria-label="Pause automatic slide rotation" aria-pressed="false">
+                                <svg class="dmm-carousel-pause-icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M7 5h4v14H7zM13 5h4v14h-4z"></path>
+                                </svg>
+                                <svg class="dmm-carousel-play-icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M8 5v14l11-7z"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <figcaption class="dmm-carousel-caption" id="dmm-carousel-caption">Beneficiary records and dashboard overview</figcaption>
+                </figure>
+            </section>
+
+            <section class="dmm-section dmm-technology" id="technology" aria-labelledby="technology-title">
+                <div class="dmm-technology-copy reveal">
+                    <h2 id="technology-title">Technologies</h2>
+                    <p>A TypeScript web application with a React and Next.js frontend and an Express.js backend.</p>
+                </div>
+                <dl class="dmm-stack-list reveal">
+                    <div>
+                        <dt>Frontend</dt>
+                        <dd>React, Next.js, TypeScript</dd>
+                    </div>
+                    <div>
+                        <dt>Backend</dt>
+                        <dd>Express.js</dd>
+                    </div>
+                    <div>
+                        <dt>Database</dt>
+                        <dd>MySQL</dd>
+                    </div>
+                    <div>
+                        <dt>Image storage</dt>
+                        <dd>Cloudflare R2 with presigned URLs</dd>
+                    </div>
+                </dl>
+            </section>
+
+            <section class="dmm-section" id="features" aria-labelledby="features-title">
+                <div class="dmm-section-heading reveal">
+                    <h2 id="features-title">Key features</h2>
+                    <p>Tools to keep social program and beneficiary information accessible and manageable.</p>
+                </div>
+
+                <div class="dmm-feature-list">
+                    <article class="dmm-feature-row reveal">
+                        <div class="dmm-feature-title">
+                            <h3>Authentication & authorization</h3>
+                        </div>
+                        <p>Authenticate users with JWT and authorize their access to system features using different permissions.</p>
+                    </article>
+                    <article class="dmm-feature-row reveal">
+                        <div class="dmm-feature-title">
+                            <h3>Project management</h3>
+                        </div>
+                        <p>Register and manage the organization’s social support projects from a dedicated system.</p>
+                    </article>
+                    <article class="dmm-feature-row reveal">
+                        <div class="dmm-feature-title">
+                            <h3>Beneficiary records</h3>
+                        </div>
+                        <p>Keep beneficiary information together, including identifying details, age, phone, and sector.</p>
+                    </article>
+                    <article class="dmm-feature-row reveal">
+                        <div class="dmm-feature-title">
+                            <h3>Secure image storage</h3>
+                        </div>
+                        <p>Store beneficiary images in Cloudflare R2 and provide access through presigned URLs instead of public image links.</p>
+                    </article>
+                    <article class="dmm-feature-row reveal">
+                        <div class="dmm-feature-title">
+                            <h3>Quick search</h3>
+                        </div>
+                        <p>Find beneficiary records by name, DPI, sector, or status using the dashboard search.</p>
+                    </article>
+                    <article class="dmm-feature-row reveal">
+                        <div class="dmm-feature-title">
+                            <h3>Report export</h3>
+                        </div>
+                        <p>Download a beneficiary report directly from the dashboard.</p>
+                    </article>
+                </div>
+            </section>
 
         </main>
-        <footer>
 
+        <section id="contact" class="container-contact dmm-contact">
+                <a class="dmm-back-to-top" href="#top" aria-label="Back to the top of the DMM page">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 19V5"></path>
+                        <path d="m5 12 7-7 7 7"></path>
+                    </svg>
+                </a>
+                <h2 class="reveal">Contact</h2>
+                <div class="contact-links reveal">
+                    <a class="contact-link" href="https://www.linkedin.com/in/kevin-ovalle-l" target="_blank" rel="noopener noreferrer" aria-label="Visitar LinkedIn">
+                        <img src="/public/images/linkedin.svg" alt="Linkedin logo">
+                    </a>
+                    <a class="contact-link" href="https://github.com/Ko-996" target="_blank" rel="noopener noreferrer" aria-label="Visitar GitHub">
+                        <img src="/public/images/github_dark.svg" alt="Github logo">
+                    </a>
+                    <a class="contact-link" href="https://mail.google.com/mail/?view=cm&fs=1&to=ovallekevin12@gmail.com" target="_blank" rel="noopener noreferrer">
+                        <img src="/public/images/gmail.svg" alt="Gmail logo">
+                        <span>ovallekevin12@gmail.com</span>
+                    </a>
+                </div>
+            </section>
+
+        <footer>
+            
         </footer>
     </body>
 </html>
-
-
-
-
-
-
