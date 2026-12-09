@@ -209,6 +209,7 @@ hr {
 .about h1 {
   grid-column: 3/4;
   align-content: center;
+  font-size: clamp(2.4rem, 5vw, 4.25rem);
 }
 
 .about p {
