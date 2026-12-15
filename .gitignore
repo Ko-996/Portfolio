@@ -38,3 +38,10 @@ Desktop.ini
 # Editor folders (personal/local)
 .idea/
 .vscode/
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
