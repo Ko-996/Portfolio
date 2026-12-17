@@ -59,6 +59,13 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v6
 
+      - name: pnpm init
+        uses: pnpm/setup@v1
+        with:
+          version: 12.29.0
+          runtime: node@lts
+          cache: false        
+
       - name: files to deploy
         run: |
           mkdir -p dist/public
